@@ -1,0 +1,12 @@
+i had some proplems with interprater of python until i work on versione 3.11
+librarries list : 
+
+Selenium
+BeautifulSoup
+Requests
+SerpAPI
+Pandas
+NumPy
+Matplotlib (for 2D/3D plots and heatmaps)
+NetworkX
+Tkinter
